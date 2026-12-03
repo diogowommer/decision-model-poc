@@ -1,0 +1,32 @@
+[project]
+name = "vip-retention-ai-poc"
+version = "0.1.0"
+description = "Local Laya experiments for the VIP Traffic Light"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "laya[serve]==0.5.6",
+  "httpx>=0.28,<1",
+  "scikit-learn>=1.7,<2",
+  "python-dotenv>=1,<2",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "ruff>=0.9,<1"]
+
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/retention_ai"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
