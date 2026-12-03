@@ -413,14 +413,6 @@ timeout, probabilidades inválidas, arredondamento, truncamento e métricas.
 Não baixam nem simulam resultados de qualidade do modelo. A inferência real é
 verificada pelos scripts smoke, evaluate e http_smoke.
 
-## Próximo marco
-
-Validar a rubrica com Marcelo/Edwin e avaliar casos independentes. Comparar o checkpoint
-Typed Decisions ou uma estratégia por sinais Noul/Score em outro experimento, mantendo
-este resultado inicial como referência. Separar validação e teste cego antes de calibrar
-qualquer critério de verde automático. Dados reais dependem dos alinhamentos de privacidade
-e autorização descritos no planejamento.
-
 Referências: [Laya](https://github.com/NandhaKishorM/laya),
 [pesos no Hugging Face](https://huggingface.co/convaiinnovations/laya),
 [TypeSafe/Jev](https://docs.typesafe.ai/introduction).
